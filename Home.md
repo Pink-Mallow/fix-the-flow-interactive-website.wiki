@@ -2,6 +2,6 @@
 1. [Analyse 🕵️‍♀️](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/1.-Analyse-%F0%9F%95%B5%EF%B8%8F%E2%80%8D%E2%99%80%EF%B8%8F)
 2. [Ontwerpen/Schetsen 🎨](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/2.-Ontwerpen-Schetsen-%F0%9F%8E%A8)
 3. [Bouwen 👩‍💻](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/3.-Bouwen-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB)
-4. [Testen 🧪](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/5.-Testen-%F0%9F%A7%AA)
-5. [Integreren 🖇️](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/4.-Integreren-%F0%9F%96%87%EF%B8%8F)
+4. [Integreren 🖇️](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/4.-Integreren-%F0%9F%96%87%EF%B8%8F)
+5. [Testen 🧪](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/5.-Testen-%F0%9F%A7%AA)
 6. [Feedback 💬](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/6.-Feedback-%F0%9F%92%AC)
