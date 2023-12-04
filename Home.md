@@ -1,7 +1,7 @@
-0. Planning ✍🏽
-1. Analyse 🕵️‍♀️
-2. Ontwerpen/Schetsen 🎨
-3. Bouwen 👩‍💻
-4. Integreren 🖇️
-5. Testen 🧪
-6. Feedback 💬
+0. [Planning ✍🏽](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
+1. [Analyse 🕵️‍♀️](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
+2. [Ontwerpen/Schetsen 🎨](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
+3. [Bouwen 👩‍💻](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
+4. [Integreren 🖇️](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
+5. [Testen 🧪](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
+6. [Feedback 💬](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
