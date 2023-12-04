@@ -1,4 +1,4 @@
-0. [Planning ✍🏽](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
+0. [Planning ✍🏽](https://github.com/Einanas/fix-the-flow-interactive-website/wiki/0.-Planning-%E2%9C%8D%F0%9F%8F%BD)
 1. [Analyse 🕵️‍♀️](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
 2. [Ontwerpen/Schetsen 🎨](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
 3. [Bouwen 👩‍💻](https://github.com/Einanas/fix-the-flow-interactive-website.wiki.git)
